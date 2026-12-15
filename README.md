@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Computer scientist with a strong foundation in Data Science, Machine Learning, and Artificial Intelligence, with hands-on experience building neural networks, regression models, and full-stack web applications. Seeking opportunities to apply analytical and technical skills to real-world problems in a dynamic environment.
+
 <!--
 **az87iz/az87iz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
